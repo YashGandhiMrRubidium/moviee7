@@ -1,6 +1,6 @@
 import React from 'react';
 import { useNavigate, useLocation } from 'react-router-dom';
-import { Home, Search, Heart, Bookmark, Tv } from 'lucide-react';
+import { Home, Search, Heart, Film, Tv, Clapperboard } from 'lucide-react';
 
 const BottomNav = () => {
   const navigate = useNavigate();
@@ -8,10 +8,11 @@ const BottomNav = () => {
 
   const navItems = [
     { path: '/', icon: Home, label: 'Home' },
+    { path: '/movies', icon: Film, label: 'Movies' },
     { path: '/tv-shows', icon: Tv, label: 'TV Shows' },
+    { path: '/anime', icon: Clapperboard, label: 'Anime' },
     { path: '/search', icon: Search, label: 'Search' },
     { path: '/favorites', icon: Heart, label: 'Favorites' },
-    { path: '/watchlist', icon: Bookmark, label: 'Watchlist' },
   ];
 
   return (
