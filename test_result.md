@@ -362,6 +362,91 @@ frontend:
         comment: "Updated search to support both movies and TV shows with filter tabs (All, Movies, TV Shows)"
 
   - task: "Watch Button on Movie Detail"
+
+  - task: "MoviesPage Component"
+    implemented: true
+    working: "NA"
+    file: "frontend/src/pages/MoviesPage.js"
+    stuck_count: 0
+    priority: "high"
+    needs_retesting: true
+    status_history:
+      - working: "NA"
+        agent: "main"
+        comment: "Created dedicated Movies page with trending, now playing, popular, top rated, and coming soon sections. Similar structure to TVShowsPage."
+
+  - task: "AnimePage Component"
+    implemented: true
+    working: "NA"
+    file: "frontend/src/pages/AnimePage.js"
+    stuck_count: 0
+    priority: "high"
+    needs_retesting: true
+    status_history:
+      - working: "NA"
+        agent: "main"
+        comment: "Created dedicated Anime page with Action, Adventure, Comedy, and Drama sections. Uses AnimeSection component with FireAnime API data."
+
+  - task: "AnimeDetailPage Component"
+    implemented: true
+    working: "NA"
+    file: "frontend/src/pages/AnimeDetailPage.js"
+    stuck_count: 0
+    priority: "high"
+    needs_retesting: true
+    status_history:
+      - working: "NA"
+        agent: "main"
+        comment: "Created anime detail page showing anime info, poster, backdrop, rating, genres, and all seasons/episodes. Episodes clickable to navigate to watch page."
+
+  - task: "WatchAnimePage Component"
+    implemented: true
+    working: "NA"
+    file: "frontend/src/pages/WatchAnimePage.js"
+    stuck_count: 0
+    priority: "high"
+    needs_retesting: true
+    status_history:
+      - working: "NA"
+        agent: "main"
+        comment: "Created anime watch page with video player using direct links from FireAnime API. Multiple source selector showing provider name and language. Displays episode stats."
+
+  - task: "BottomNav 6 Buttons Update"
+    implemented: true
+    working: "NA"
+    file: "frontend/src/components/BottomNav.js"
+    stuck_count: 0
+    priority: "medium"
+    needs_retesting: true
+    status_history:
+      - working: "NA"
+        agent: "main"
+        comment: "Updated bottom navigation to include 6 buttons: Home, Movies, TV Shows, Anime, Search, Favorites. Made responsive for mobile with smaller text/icons."
+
+  - task: "App Routes Update"
+    implemented: true
+    working: "NA"
+    file: "frontend/src/App.js"
+    stuck_count: 0
+    priority: "medium"
+    needs_retesting: true
+    status_history:
+      - working: "NA"
+        agent: "main"
+        comment: "Added new routes: /movies, /anime, /anime/:slug, /watch/anime/:slug. Imported all new page components."
+
+  - task: "AnimeSection Navigation Update"
+    implemented: true
+    working: "NA"
+    file: "frontend/src/components/AnimeSection.js"
+    stuck_count: 0
+    priority: "low"
+    needs_retesting: true
+    status_history:
+      - working: "NA"
+        agent: "main"
+        comment: "Updated AnimeSection to navigate to anime detail page when anime card is clicked using slug."
+
     implemented: true
     working: true
     file: "frontend/src/pages/MovieDetailPage.js"
