@@ -173,6 +173,19 @@ backend:
         agent: "testing"
         comment: "All 6 anime endpoints tested and working correctly. GET /api/anime/sliders returns featured anime with proper data structure. GET /api/anime/search?q=naruto returns search results. GET /api/anime/genres returns genre list. GET /api/anime/genre?genere=Action&page=1 returns Action anime. GET /api/anime/calendars returns upcoming releases. GET /api/anime/details?slug=naruto-shippuden returns anime details. All endpoints return 200 status and proper FireAnime API data format."
 
+
+  - task: "Anime Episode Endpoint"
+    implemented: true
+    working: "NA"
+    file: "backend/server.py"
+    stuck_count: 0
+    priority: "high"
+    needs_retesting: true
+    status_history:
+      - working: "NA"
+        agent: "main"
+        comment: "Added anime episode endpoint that fetches episode details with video links from FireAnime API. Endpoint: /api/anime/episode?slug={slug}&season={season}&episode={episode}. Returns anime_episode_links array with direct video URLs."
+
 frontend:
   - task: "WebSocket Client Hook"
     implemented: true
