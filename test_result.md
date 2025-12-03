@@ -465,7 +465,13 @@ metadata:
   run_ui: false
 
 test_plan:
-  current_focus: []
+  current_focus:
+    - "Anime Episode Endpoint"
+    - "MoviesPage Component"
+    - "AnimePage Component"
+    - "AnimeDetailPage Component"
+    - "WatchAnimePage Component"
+    - "BottomNav 6 Buttons Update"
   stuck_tasks: []
   test_all: false
   test_priority: "high_first"
