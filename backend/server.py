@@ -584,6 +584,23 @@ async def get_anime_details(slug: str):
         )
         return response.json()
 
+@api_router.get("/anime/episode")
+async def get_anime_episode(slug: str, season: int, episode: int):
+    """Get anime episode with video links"""
+    if not slug:
+        raise HTTPException(status_code=400, detail="Query parameter 'slug' is required")
+    if season is None:
+        raise HTTPException(status_code=400, detail="Query parameter 'season' is required")
+    if episode is None:
+        raise HTTPException(status_code=400, detail="Query parameter 'episode' is required")
+    
+    async with httpx.AsyncClient() as client:
+        response = await client.get(
+            f"{FIREANIME_BASE_URL}/anime/episode",
+            params={"slug": slug, "season": season, "episode": episode}
+        )
+        return response.json()
+
 # Include the router in the main app
 app.include_router(api_router)
 
