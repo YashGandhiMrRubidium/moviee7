@@ -81,8 +81,10 @@ const AnimeSection = ({ title, animes, loading }) => {
                 <MovieCard 
                   movie={transformedAnime} 
                   onClick={() => {
-                    // For now, just log - can implement anime detail page later
-                    console.log('Anime clicked:', anime);
+                    // Navigate to anime detail page
+                    if (anime.slug) {
+                      navigate(`/anime/${anime.slug}`);
+                    }
                   }} 
                 />
               </div>
